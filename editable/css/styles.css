@@ -245,6 +245,7 @@ input:focus-visible {
   position: absolute;
   inset: 0;
   z-index: 0;
+  background: #0a1224;
 }
 
 .hero-media video,
