@@ -1,0 +1,19 @@
+{
+  "name": "barkwave-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Barkwave — editable static site",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "serve editable -l 5173"
+  },
+  "dependencies": {
+    "serve-handler": "^6.1.6"
+  },
+  "devDependencies": {
+    "serve": "^14.2.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

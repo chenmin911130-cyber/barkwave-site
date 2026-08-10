@@ -1,0 +1,152 @@
+﻿[
+    {
+        "Type":  "image",
+        "File":  "58alAm4tmqiZ9SLI6f54iX0mcA.jpg",
+        "Bytes":  100104,
+        "Ok":  true
+    },
+    {
+        "Type":  "image",
+        "File":  "a4QnEvbO6V0RfSClrDxqHTMzbdY.jpg",
+        "Bytes":  180728,
+        "Ok":  true
+    },
+    {
+        "Type":  "image",
+        "File":  "AYabo8OVGK5CobrcXuUsYdG6APo.jpg",
+        "Bytes":  118152,
+        "Ok":  true
+    },
+    {
+        "Type":  "image",
+        "File":  "EAgnx7d0iYLh8lDPXDnhGInmLQ.jpg",
+        "Bytes":  297892,
+        "Ok":  true
+    },
+    {
+        "Type":  "image",
+        "File":  "iaCV3dpAkY6C4HEPTWyxnccJZ5o.jpg",
+        "Bytes":  360286,
+        "Ok":  true
+    },
+    {
+        "Type":  "image",
+        "File":  "KkNseiKxfchmyUY1bw7LmOFdg.jpg",
+        "Bytes":  71932,
+        "Ok":  true
+    },
+    {
+        "Type":  "image",
+        "File":  "Lfowb8zIpXLdart5boJzhKNI.jpg",
+        "Bytes":  80031,
+        "Ok":  true
+    },
+    {
+        "Type":  "image",
+        "File":  "RkBDOhklXnPv26NnVIOR3ZdvE4.jpg",
+        "Bytes":  70765,
+        "Ok":  true
+    },
+    {
+        "Type":  "image",
+        "File":  "vC8Dz1SVWtuLX9aJ12aD6ZHV7k.jpg",
+        "Bytes":  73251,
+        "Ok":  true
+    },
+    {
+        "Type":  "image",
+        "File":  "YTC7TadIo4PEQIeTXUG4ighshOA.jpg",
+        "Bytes":  147456,
+        "Ok":  true
+    },
+    {
+        "Type":  "video",
+        "File":  "hero.mp4",
+        "Bytes":  2691788,
+        "Ok":  true
+    },
+    {
+        "Type":  "font",
+        "File":  "5vvr9Vy74if2I6bQbJvbw7SY1pQ.woff2",
+        "Bytes":  8896,
+        "Ok":  true
+    },
+    {
+        "Type":  "font",
+        "File":  "b6Y37FthZeALduNqHicBT6FutY.woff2",
+        "Bytes":  4168,
+        "Ok":  true
+    },
+    {
+        "Type":  "font",
+        "File":  "EOr0mi4hNtlgWNn9if640EZzXCo.woff2",
+        "Bytes":  7116,
+        "Ok":  true
+    },
+    {
+        "Type":  "font",
+        "File":  "GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2",
+        "Bytes":  27380,
+        "Ok":  true
+    },
+    {
+        "Type":  "font",
+        "File":  "JeYwfuaPfZHQhEG8U5gtPDZ7WQ.woff2",
+        "Bytes":  25348,
+        "Ok":  true
+    },
+    {
+        "Type":  "font",
+        "File":  "OYrD2tBIBPvoJXiIHnLoOXnY9M.woff2",
+        "Bytes":  6652,
+        "Ok":  true
+    },
+    {
+        "Type":  "font",
+        "File":  "Y9k9QrlZAqio88Klkmbd8VoMQc.woff2",
+        "Bytes":  4504,
+        "Ok":  true
+    },
+    {
+        "Type":  "font",
+        "File":  "ECOUY4IVDS6VGQYSST232TDR3EZRRMCW.woff2",
+        "Bytes":  24340,
+        "Ok":  true
+    },
+    {
+        "Type":  "font",
+        "File":  "BB6C7YWXOMIC6G7LPBRQNIGD2FKV5DQB.woff2",
+        "Bytes":  24540,
+        "Ok":  true
+    },
+    {
+        "Type":  "font",
+        "File":  "OAO3FLMO5KOXWLXSTUJGS4EGOYFMSDQ3.woff2",
+        "Bytes":  24828,
+        "Ok":  true
+    },
+    {
+        "Type":  "font",
+        "File":  "NTHDIHEFNRRDAFXF6EKGHNYZ4FA3VMWE.woff2",
+        "Bytes":  23564,
+        "Ok":  true
+    },
+    {
+        "Type":  "icon",
+        "File":  "default-favicon-light.v1.png",
+        "Bytes":  223,
+        "Ok":  true
+    },
+    {
+        "Type":  "icon",
+        "File":  "default-favicon-dark.v1.png",
+        "Bytes":  227,
+        "Ok":  true
+    },
+    {
+        "Type":  "icon",
+        "File":  "default-touch-icon.v3.png",
+        "Bytes":  8598,
+        "Ok":  true
+    }
+]
