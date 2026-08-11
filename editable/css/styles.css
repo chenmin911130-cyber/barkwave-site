@@ -225,6 +225,7 @@ input:focus-visible {
   display: grid;
   place-items: center;
   cursor: pointer;
+  text-decoration: none;
 }
 
 .menu-toggle {
